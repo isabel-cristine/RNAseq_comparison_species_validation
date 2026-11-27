@@ -35,8 +35,7 @@ Scripts e Função:
 RNAseq_species_validation/
 ##01_scripts/
 
--01_build_database.py
-
+- 01_build_database.py
 02_build_ortholog_tables.py
 
 03_simulate_reads.py
