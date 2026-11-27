@@ -1,0 +1,22 @@
+gene_symbol,mouse_total_reads,mouse_correct,mouse_correct_percent,mouse_ambiguous,mouse_ambiguous_percent,mouse_incorrect,mouse_unmapped,macaque_total_reads,macaque_correct,macaque_correct_percent,macaque_ambiguous,macaque_ambiguous_percent,macaque_incorrect,macaque_unmapped,discrimination_category,ambiguity_category,interpretation
+ACVRL1,0,0,0.0000,0,0.0000,0,0,663,505,76.1689,158,23.8311,0,0,moderate,moderate,moderate discrimination; moderate observed ambiguity
+ANGPT1,0,0,0.0000,0,0.0000,0,0,182,88,48.3516,94,51.6484,0,0,low,very_high,low discrimination; very_high observed ambiguity
+ANGPT2,0,0,0.0000,0,0.0000,0,0,27,27,100.0000,0,0.0000,0,0,high,low,high discrimination; low observed ambiguity
+DLL4,0,0,0.0000,0,0.0000,0,0,650,568,87.3846,82,12.6154,0,0,moderate,moderate,moderate discrimination; moderate observed ambiguity
+ENG,0,0,0.0000,0,0.0000,0,0,166,161,96.9880,5,3.0120,0,0,high,low,high discrimination; low observed ambiguity
+EPAS1,0,0,0.0000,0,0.0000,0,0,771,447,57.9767,324,42.0233,0,0,low,high,low discrimination; high observed ambiguity
+FGF2,0,0,0.0000,0,0.0000,0,0,45,11,24.4444,34,75.5556,0,0,low,very_high,low discrimination; very_high observed ambiguity
+FGFR1,0,0,0.0000,0,0.0000,0,0,2940,1314,44.6939,1626,55.3061,0,0,low,very_high,low discrimination; very_high observed ambiguity
+FGFR2,0,0,0.0000,0,0.0000,0,0,1153,277,24.0243,876,75.9757,0,0,low,very_high,low discrimination; very_high observed ambiguity
+FLT1,0,0,0.0000,0,0.0000,0,0,2060,1866,90.5825,194,9.4175,0,0,high,low,high discrimination; low observed ambiguity
+FLT4,0,0,0.0000,0,0.0000,0,0,142,126,88.7324,16,11.2676,0,0,moderate,moderate,moderate discrimination; moderate observed ambiguity
+HIF1A,0,0,0.0000,0,0.0000,0,0,862,490,56.8445,372,43.1555,0,0,low,high,low discrimination; high observed ambiguity
+KDR,0,0,0.0000,0,0.0000,0,0,204,103,50.4902,101,49.5098,0,0,low,high,low discrimination; high observed ambiguity
+NOTCH1,0,0,0.0000,0,0.0000,0,0,1310,1163,88.7786,147,11.2214,0,0,moderate,moderate,moderate discrimination; moderate observed ambiguity
+NRP2,0,0,0.0000,0,0.0000,0,0,1586,794,50.0631,792,49.9369,0,0,low,high,low discrimination; high observed ambiguity
+PDGFB,0,0,0.0000,0,0.0000,0,0,46,39,84.7826,7,15.2174,0,0,moderate,moderate,moderate discrimination; moderate observed ambiguity
+PDGFRB,0,0,0.0000,0,0.0000,0,0,812,695,85.5911,117,14.4089,0,0,moderate,moderate,moderate discrimination; moderate observed ambiguity
+PGF,0,0,0.0000,0,0.0000,0,0,122,122,100.0000,0,0.0000,0,0,high,low,high discrimination; low observed ambiguity
+TGFBR1,0,0,0.0000,0,0.0000,0,0,974,198,20.3285,776,79.6715,0,0,low,very_high,low discrimination; very_high observed ambiguity
+TGFBR2,0,0,0.0000,0,0.0000,0,0,395,309,78.2278,86,21.7722,0,0,moderate,moderate,moderate discrimination; moderate observed ambiguity
+VEGFA,0,0,0.0000,0,0.0000,0,0,1010,656,64.9505,354,35.0495,0,0,low,high,low discrimination; high observed ambiguity
