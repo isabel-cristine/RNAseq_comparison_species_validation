@@ -33,43 +33,51 @@ Scripts e Função:
 ## Estrutura final do projeto:
 
 RNAseq_species_validation/
+
 ##01_scripts/
 
 - 01_build_database.py
-02_build_ortholog_tables.py
-
-03_simulate_reads.py
-
-04_export_reads.py
-05_compare_reads.py
-06_analyze_angiogenesis_truth.py
-07_make_angiogenesis_table.py
-08_analyze_angiogenesis_table.py
-09_analyze_angiogenesis_isoforms_truth.py
-build_transcript_index.py
+- 02_build_ortholog_tables.py
+- 03_simulate_reads.py
+- 04_export_reads.py
+- 05_compare_reads.py
+- 06_analyze_angiogenesis_truth.py
+- 07_make_angiogenesis_table.py
+- 08_analyze_angiogenesis_table.py
+- 09_analyze_angiogenesis_isoforms_truth.py
+- build_transcript_index.py
+  
 ##02_reference/
-combined_transcriptome.fa
-orthologs_high_confidence.tsv
-##macaque/
-└── Macaca_mulatta.Mmul_10.cdna.all.fa
-##mouse/
-Mus_musculus.GRCm39.cdna.all.fa
+
+- combined_transcriptome.fa
+- orthologs_high_confidence.tsv
+  
+###macaque/
+-- Macaca_mulatta.Mmul_10.cdna.all.fa
+
+###mouse/
+-- Mus_musculus.GRCm39.cdna.all.fa
+  
 ##03_database/
-rna_species_validation.db
+- rna_species_validation.db
+  
 ##04_reads/
-mixed_reads.fastq.gz
-read_truth.tsv.gz
+- mixed_reads.fastq.gz
+- read_truth.tsv.gz
+  
 ##05_alignment/
+
 ##alignment/
-aligned.bam
+- aligned.bam
 
 ##07_results/
-read_classification.tsv
-angiogenesis_gene_summary.tsv
-angiogenesis_transcript_summary.tsv
-angiogenesis_gene_summary_bilateral.tsv
-angiogenesis_transcript_summary_bilateral.tsv
-###angiogenesis_truth_summary_bilateral.tsv
-###angiogenesis_comparative_table.csv
-###angiogenesis_analytical_table.csv
+- read_classification.tsv
+- angiogenesis_gene_summary.tsv
+- angiogenesis_transcript_summary.tsv
+- angiogenesis_gene_summary_bilateral.tsv
+- angiogenesis_transcript_summary_bilateral.tsv
+- angiogenesis_truth_summary_bilateral.tsv
+- angiogenesis_comparative_table.csv
+- angiogenesis_analytical_table.csv
+  
 ##Read_me.md
