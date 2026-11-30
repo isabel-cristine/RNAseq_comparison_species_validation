@@ -1,5 +1,5 @@
 # RNA-seq Species Validation
-This repository presents a hypothetical study on the feasibility of in silico separation of RNA sequences originating from two distinct species, assuming a scenario in which both were sequenced together in a single pool, without the use of individual barcodes.
+This repository presents a hypothetical study on the feasibility of in silico separation of RNA sequences originating from two distinct species, assuming a scenario in which both were sequenced together in a single pool, without the use of individual barcodes. -- Vibe coding
 ## Objetivo
 
 Esse projeto teve como objetivo avaliar se reads de RNA-seq provenientes de *Mus musculus* e *Macaca mulatta*, presentes em uma mesma amostra e sem barcodes específicos de espécie, podem ser separados computacionalmente a partir de um transcriptoma combinado.
